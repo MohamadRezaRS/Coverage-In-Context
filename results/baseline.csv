@@ -1,0 +1,13 @@
+corpus,answer_model,accuracy_pct,choice_pct,open_pct,ai_open_pct,human_open_pct
+FA,gpt-6.1-sol,70.5,87,54,68,40
+EN,gpt-6.1-sol,62.5,74,51,80,22
+FA,grok-4.7,66.0,82,50,66,34
+EN,grok-4.7,63.0,70,56,80,32
+FA,gpt-6.1-terra,66.0,79,53,66,40
+EN,gpt-6.1-terra,62.5,70,55,82,28
+FA,gpt-6-luna,65.0,79,51,68,34
+EN,gpt-6-luna,61.0,69,53,82,24
+FA,glm-5.3-flash,64.0,75,53,64,42
+EN,glm-5.3-flash,63.5,72,55,80,30
+FA,deepseek-v4-flash,60.5,73,48,60,36
+EN,deepseek-v4-flash,62.0,74,50,72,28

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="435" viewBox="0 0 1000 435" role="img"><title>Model-call cost and answer accuracy</title><desc>Selected answer models, 200 questions per corpus. Bars use a separate cost scale for each corpus.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="435" rx="16" fill="#f3f6f9"/>
+<text x="28" y="41" text-anchor="start" font-size="27" fill="#142d44" font-weight="700">Model-call cost and answer accuracy</text>
+<text x="28" y="72" text-anchor="start" font-size="18" fill="#466077" font-weight="400">Selected answer models, 200 questions per corpus. Bars use a separate cost scale for each corpus.</text>
+<text x="27" y="119" text-anchor="start" font-size="21" fill="#00786b" font-weight="700">Persian  /  GPT-6.1 Sol</text>
+<text x="73" y="157" text-anchor="start" font-size="17" fill="#466077" font-weight="700">USD per 1,000 questions</text>
+<text x="477" y="157" text-anchor="end" font-size="17" fill="#466077" font-weight="700">Acc.</text>
+<text x="27" y="199" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P1</text>
+<rect x="73" y="178" width="246" height="27" rx="4" fill="#dae4ee"/>
+<rect x="73" y="178" width="85.2718" height="27" rx="4" fill="#00786b"/>
+<text x="330" y="199" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">$10.399</text>
+<text x="477" y="199" text-anchor="end" font-size="18" fill="#142d44" font-weight="700">70.5%</text>
+<text x="27" y="248" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P2</text>
+<rect x="73" y="227" width="246" height="27" rx="4" fill="#dae4ee"/>
+<rect x="73" y="227" width="219.8338" height="27" rx="4" fill="#00786b"/>
+<text x="330" y="248" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">$26.809</text>
+<text x="477" y="248" text-anchor="end" font-size="18" fill="#142d44" font-weight="700">87.5%</text>
+<text x="27" y="297" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P3</text>
+<rect x="73" y="276" width="246" height="27" rx="4" fill="#dae4ee"/>
+<rect x="73" y="276" width="187.4766" height="27" rx="4" fill="#00786b"/>
+<text x="330" y="297" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">$22.863</text>
+<text x="477" y="297" text-anchor="end" font-size="18" fill="#142d44" font-weight="700">93.0%</text>
+<text x="27" y="346" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P4</text>
+<rect x="73" y="325" width="246" height="27" rx="4" fill="#dae4ee"/>
+<rect x="73" y="325" width="195.8242" height="27" rx="4" fill="#00786b"/>
+<text x="330" y="346" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">$23.881</text>
+<text x="477" y="346" text-anchor="end" font-size="18" fill="#142d44" font-weight="700">93.0%</text>
+<text x="517" y="119" text-anchor="start" font-size="21" fill="#3157a4" font-weight="700">English  /  GLM-5.3 Flash</text>
+<text x="563" y="157" text-anchor="start" font-size="17" fill="#466077" font-weight="700">USD per 1,000 questions</text>
+<text x="967" y="157" text-anchor="end" font-size="17" fill="#466077" font-weight="700">Acc.</text>
+<text x="517" y="199" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P1</text>
+<rect x="563" y="178" width="246" height="27" rx="4" fill="#dae4ee"/>
+<rect x="563" y="178" width="55.6575" height="27" rx="4" fill="#3157a4"/>
+<text x="820" y="199" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">$0.905</text>
+<text x="967" y="199" text-anchor="end" font-size="18" fill="#142d44" font-weight="700">63.5%</text>
+<text x="517" y="248" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P2</text>
+<rect x="563" y="227" width="246" height="27" rx="4" fill="#dae4ee"/>
+<rect x="563" y="227" width="232.839" height="27" rx="4" fill="#3157a4"/>
+<text x="820" y="248" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">$3.786</text>
+<text x="967" y="248" text-anchor="end" font-size="18" fill="#142d44" font-weight="700">83.0%</text>
+<text x="517" y="297" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P3</text>
+<rect x="563" y="276" width="246" height="27" rx="4" fill="#dae4ee"/>
+<rect x="563" y="276" width="170.97" height="27" rx="4" fill="#3157a4"/>
+<text x="820" y="297" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">$2.780</text>
+<text x="967" y="297" text-anchor="end" font-size="18" fill="#142d44" font-weight="700">83.5%</text>
+<text x="517" y="346" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P4</text>
+<rect x="563" y="325" width="246" height="27" rx="4" fill="#dae4ee"/>
+<rect x="563" y="325" width="244.278" height="27" rx="4" fill="#3157a4"/>
+<text x="820" y="346" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">$3.972</text>
+<text x="967" y="346" text-anchor="end" font-size="18" fill="#142d44" font-weight="700">89.5%</text>
+<text x="27" y="407" text-anchor="start" font-size="17" fill="#466077" font-weight="400">P3 has the lowest model-call cost among P2–P4. The P4 ranking call raises total cost in both corpora.</text></g></svg>

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="586" viewBox="0 0 1000 586" role="img"><title>DeepSeek V4 Flash across all four pipelines</title><desc>Both corpora use the same cost and time scales. Accuracy covers 200 questions per corpus.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="586" rx="16" fill="#f3f6f9"/>
+<text x="28" y="41" text-anchor="start" font-size="27" fill="#142d44" font-weight="700">DeepSeek V4 Flash across all four pipelines</text>
+<text x="28" y="72" text-anchor="start" font-size="18" fill="#466077" font-weight="400">Both corpora use the same cost and time scales. Accuracy covers 200 questions per corpus.</text>
+<text x="130" y="123" text-anchor="start" font-size="19" fill="#142d44" font-weight="700">USD per 1,000 questions</text>
+<text x="508" y="123" text-anchor="start" font-size="19" fill="#142d44" font-weight="700">Seconds per question</text>
+<text x="965" y="123" text-anchor="end" font-size="19" fill="#142d44" font-weight="700">Accuracy</text>
+<text x="27" y="163" text-anchor="start" font-size="21" fill="#00786b" font-weight="700">Persian</text>
+<text x="28" y="195" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P1</text>
+<rect x="130" y="177" width="234" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="130" y="177" width="41.912000000000006" height="22" rx="3" fill="#00786b"/>
+<text x="377" y="195" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">$0.806</text>
+<rect x="508" y="177" width="270" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="508.0" y="177" width="158.436" height="22" rx="0" fill="#142d44"/>
+<text x="790" y="195" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">2.934</text>
+<text x="965" y="195" text-anchor="end" font-size="19" fill="#00786b" font-weight="700">60.5%</text>
+<text x="28" y="233" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P2</text>
+<rect x="130" y="215" width="234" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="130" y="215" width="108.94000000000001" height="22" rx="3" fill="#00786b"/>
+<text x="377" y="233" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">$2.095</text>
+<rect x="508" y="215" width="270" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="508.0" y="215" width="202.82399999999998" height="22" rx="0" fill="#142d44"/>
+<text x="790" y="233" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">3.756</text>
+<text x="965" y="233" text-anchor="end" font-size="19" fill="#00786b" font-weight="700">78.5%</text>
+<text x="28" y="271" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P3</text>
+<rect x="130" y="253" width="234" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="130" y="253" width="76.18" height="22" rx="3" fill="#00786b"/>
+<text x="377" y="271" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">$1.465</text>
+<rect x="508" y="253" width="270" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="508" y="253" width="26.298" height="22" rx="0" fill="#d18a28"/>
+<rect x="534.298" y="253" width="197.208" height="22" rx="0" fill="#142d44"/>
+<text x="790" y="271" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">4.139</text>
+<text x="965" y="271" text-anchor="end" font-size="19" fill="#00786b" font-weight="700">80.0%</text>
+<text x="28" y="309" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P4</text>
+<rect x="130" y="291" width="234" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="130" y="291" width="165.984" height="22" rx="3" fill="#00786b"/>
+<text x="377" y="309" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">$3.192</text>
+<rect x="508" y="291" width="270" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="508" y="291" width="94.608" height="22" rx="0" fill="#d18a28"/>
+<rect x="602.608" y="291" width="168.264" height="22" rx="0" fill="#142d44"/>
+<text x="790" y="309" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">4.868</text>
+<text x="965" y="309" text-anchor="end" font-size="19" fill="#00786b" font-weight="700">84.0%</text>
+<text x="27" y="361" text-anchor="start" font-size="21" fill="#3157a4" font-weight="700">English</text>
+<text x="28" y="393" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P1</text>
+<rect x="130" y="375" width="234" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="130" y="375" width="50.388" height="22" rx="3" fill="#3157a4"/>
+<text x="377" y="393" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">$0.969</text>
+<rect x="508" y="375" width="270" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="508.0" y="375" width="147.906" height="22" rx="0" fill="#142d44"/>
+<text x="790" y="393" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">2.739</text>
+<text x="965" y="393" text-anchor="end" font-size="19" fill="#3157a4" font-weight="700">62.0%</text>
+<text x="28" y="431" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P2</text>
+<rect x="130" y="413" width="234" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="130" y="413" width="213.772" height="22" rx="3" fill="#3157a4"/>
+<text x="377" y="431" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">$4.111</text>
+<rect x="508" y="413" width="270" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="508.0" y="413" width="170.046" height="22" rx="0" fill="#142d44"/>
+<text x="790" y="431" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">3.149</text>
+<text x="965" y="431" text-anchor="end" font-size="19" fill="#3157a4" font-weight="700">80.0%</text>
+<text x="28" y="469" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P3</text>
+<rect x="130" y="451" width="234" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="130" y="451" width="118.92399999999999" height="22" rx="3" fill="#3157a4"/>
+<text x="377" y="469" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">$2.287</text>
+<rect x="508" y="451" width="270" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="508" y="451" width="19.061999999999998" height="22" rx="0" fill="#d18a28"/>
+<rect x="527.062" y="451" width="167.886" height="22" rx="0" fill="#142d44"/>
+<text x="790" y="469" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">3.462</text>
+<text x="965" y="469" text-anchor="end" font-size="19" fill="#3157a4" font-weight="700">83.0%</text>
+<text x="28" y="507" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P4</text>
+<rect x="130" y="489" width="234" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="130" y="489" width="214.916" height="22" rx="3" fill="#3157a4"/>
+<text x="377" y="507" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">$4.133</text>
+<rect x="508" y="489" width="270" height="22" rx="3" fill="#dfe7ef"/>
+<rect x="508" y="489" width="79.00200000000001" height="22" rx="0" fill="#d18a28"/>
+<rect x="587.002" y="489" width="159.51600000000002" height="22" rx="0" fill="#142d44"/>
+<text x="790" y="507" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">4.417</text>
+<text x="965" y="507" text-anchor="end" font-size="19" fill="#3157a4" font-weight="700">88.0%</text>
+<line x1="27" x2="965" y1="328" y2="328" stroke="#d7e1eb" stroke-width="2"/>
+<rect x="28" y="545" width="18" height="18" rx="3" fill="#d18a28"/>
+<text x="56" y="561" text-anchor="start" font-size="17" fill="#466077" font-weight="400">Routing and evidence selection</text>
+<rect x="340" y="545" width="18" height="18" rx="3" fill="#142d44"/>
+<text x="368" y="561" text-anchor="start" font-size="17" fill="#466077" font-weight="400">Answer generation</text>
+<text x="966" y="561" text-anchor="end" font-size="17" fill="#466077" font-weight="400">Local retrieval time excluded</text></g></svg>

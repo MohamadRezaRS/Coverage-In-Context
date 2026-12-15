@@ -1,0 +1,22 @@
+{
+  "model": "subq-snap-1.2",
+  "state": "{question_and_ten_complete_evidence_unit_blocks}",
+  "questions": {
+    "best_unit": {
+      "type": "choice",
+      "instructions": "You are selecting the single most essential legal evidence unit for answering the user's question. Evaluate each numbered evidence unit's relevance, legal applicability, and completeness for answering the question.",
+      "criteria": {
+        "unit_1": "Evidence Unit 1 is the most essential unit for answering the question.",
+        "unit_2": "Evidence Unit 2 is the most essential unit for answering the question.",
+        "unit_3": "Evidence Unit 3 is the most essential unit for answering the question.",
+        "unit_4": "Evidence Unit 4 is the most essential unit for answering the question.",
+        "unit_5": "Evidence Unit 5 is the most essential unit for answering the question.",
+        "unit_6": "Evidence Unit 6 is the most essential unit for answering the question.",
+        "unit_7": "Evidence Unit 7 is the most essential unit for answering the question.",
+        "unit_8": "Evidence Unit 8 is the most essential unit for answering the question.",
+        "unit_9": "Evidence Unit 9 is the most essential unit for answering the question.",
+        "unit_10": "Evidence Unit 10 is the most essential unit for answering the question."
+      }
+    }
+  }
+}

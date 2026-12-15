@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="427" viewBox="0 0 1000 427" role="img"><title>How each pipeline builds the answer prompt</title><desc>All four use hybrid retrieval and a cross-encoder to rank passages inside the chosen search scope.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="427" rx="16" fill="#f3f6f9"/>
+<text x="28" y="41" text-anchor="start" font-size="27" fill="#142d44" font-weight="700">How each pipeline builds the answer prompt</text>
+<text x="28" y="72" text-anchor="start" font-size="18" fill="#466077" font-weight="400">All four use hybrid retrieval and a cross-encoder to rank passages inside the chosen search scope.</text>
+<text x="179" y="116" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">Search scope</text>
+<text x="407" y="116" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">Top passages</text>
+<text x="631" y="116" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">Graph expansion</text>
+<text x="863" y="116" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">Answer context</text>
+<text x="24" y="162" text-anchor="start" font-size="20" fill="#142d44" font-weight="700">P1</text>
+<rect x="85" y="133" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="179" y="162" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">Full corpus</text>
+<line x1="279" x2="299" y1="155" y2="155" stroke="#466077" stroke-width="2"/>
+<line x1="293" x2="299" y1="149" y2="155" stroke="#466077" stroke-width="2"/>
+<line x1="293" x2="299" y1="161" y2="155" stroke="#466077" stroke-width="2"/>
+<rect x="313" y="133" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="407" y="162" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">10 passages</text>
+<line x1="507" x2="527" y1="155" y2="155" stroke="#466077" stroke-width="2"/>
+<line x1="521" x2="527" y1="149" y2="155" stroke="#466077" stroke-width="2"/>
+<line x1="521" x2="527" y1="161" y2="155" stroke="#466077" stroke-width="2"/>
+<rect x="537" y="133" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="631" y="162" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">None</text>
+<line x1="731" x2="751" y1="155" y2="155" stroke="#466077" stroke-width="2"/>
+<line x1="745" x2="751" y1="149" y2="155" stroke="#466077" stroke-width="2"/>
+<line x1="745" x2="751" y1="161" y2="155" stroke="#466077" stroke-width="2"/>
+<rect x="769" y="133" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="863" y="162" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">10 passages</text>
+<text x="24" y="221" text-anchor="start" font-size="20" fill="#142d44" font-weight="700">P2</text>
+<rect x="85" y="192" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="179" y="221" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">Full corpus</text>
+<line x1="279" x2="299" y1="214" y2="214" stroke="#466077" stroke-width="2"/>
+<line x1="293" x2="299" y1="208" y2="214" stroke="#466077" stroke-width="2"/>
+<line x1="293" x2="299" y1="220" y2="214" stroke="#466077" stroke-width="2"/>
+<rect x="313" y="192" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="407" y="221" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">5 passages</text>
+<line x1="507" x2="527" y1="214" y2="214" stroke="#466077" stroke-width="2"/>
+<line x1="521" x2="527" y1="208" y2="214" stroke="#466077" stroke-width="2"/>
+<line x1="521" x2="527" y1="220" y2="214" stroke="#466077" stroke-width="2"/>
+<rect x="537" y="192" width="188" height="45" rx="7" fill="#00786b"/>
+<text x="631" y="221" text-anchor="middle" font-size="18" fill="#ffffff" font-weight="700">5 units</text>
+<line x1="731" x2="751" y1="214" y2="214" stroke="#466077" stroke-width="2"/>
+<line x1="745" x2="751" y1="208" y2="214" stroke="#466077" stroke-width="2"/>
+<line x1="745" x2="751" y1="220" y2="214" stroke="#466077" stroke-width="2"/>
+<rect x="769" y="192" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="863" y="221" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">All 5 units</text>
+<text x="24" y="280" text-anchor="start" font-size="20" fill="#142d44" font-weight="700">P3</text>
+<rect x="85" y="251" width="188" height="45" rx="7" fill="#00786b"/>
+<text x="179" y="280" text-anchor="middle" font-size="18" fill="#ffffff" font-weight="700">Confidence gate</text>
+<line x1="279" x2="299" y1="273" y2="273" stroke="#466077" stroke-width="2"/>
+<line x1="293" x2="299" y1="267" y2="273" stroke="#466077" stroke-width="2"/>
+<line x1="293" x2="299" y1="279" y2="273" stroke="#466077" stroke-width="2"/>
+<rect x="313" y="251" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="407" y="280" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">5 passages</text>
+<line x1="507" x2="527" y1="273" y2="273" stroke="#466077" stroke-width="2"/>
+<line x1="521" x2="527" y1="267" y2="273" stroke="#466077" stroke-width="2"/>
+<line x1="521" x2="527" y1="279" y2="273" stroke="#466077" stroke-width="2"/>
+<rect x="537" y="251" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="631" y="280" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">5 units</text>
+<line x1="731" x2="751" y1="273" y2="273" stroke="#466077" stroke-width="2"/>
+<line x1="745" x2="751" y1="267" y2="273" stroke="#466077" stroke-width="2"/>
+<line x1="745" x2="751" y1="279" y2="273" stroke="#466077" stroke-width="2"/>
+<rect x="769" y="251" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="863" y="280" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">All 5 units</text>
+<text x="24" y="339" text-anchor="start" font-size="20" fill="#142d44" font-weight="700">P4</text>
+<rect x="85" y="310" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="179" y="339" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">Confidence gate</text>
+<line x1="279" x2="299" y1="332" y2="332" stroke="#466077" stroke-width="2"/>
+<line x1="293" x2="299" y1="326" y2="332" stroke="#466077" stroke-width="2"/>
+<line x1="293" x2="299" y1="338" y2="332" stroke="#466077" stroke-width="2"/>
+<rect x="313" y="310" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="407" y="339" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">10 passages</text>
+<line x1="507" x2="527" y1="332" y2="332" stroke="#466077" stroke-width="2"/>
+<line x1="521" x2="527" y1="326" y2="332" stroke="#466077" stroke-width="2"/>
+<line x1="521" x2="527" y1="338" y2="332" stroke="#466077" stroke-width="2"/>
+<rect x="537" y="310" width="188" height="45" rx="7" fill="#ffffff"/>
+<text x="631" y="339" text-anchor="middle" font-size="18" fill="#142d44" font-weight="400">10 units</text>
+<line x1="731" x2="751" y1="332" y2="332" stroke="#466077" stroke-width="2"/>
+<line x1="745" x2="751" y1="326" y2="332" stroke="#466077" stroke-width="2"/>
+<line x1="745" x2="751" y1="338" y2="332" stroke="#466077" stroke-width="2"/>
+<rect x="769" y="310" width="188" height="45" rx="7" fill="#00786b"/>
+<text x="863" y="339" text-anchor="middle" font-size="18" fill="#ffffff" font-weight="700">Best 4 units</text>
+<text x="28" y="386" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">The gate selects one branch at confidence ≥ 0.95 and searches the full corpus otherwise.</text>
+<text x="28" y="411" text-anchor="start" font-size="17" fill="#466077" font-weight="400">Each unit contains a seed passage and its linked evidence. P4 ranks units before removing duplicates.</text></g></svg>

@@ -1,0 +1,11 @@
+corpus,router,correct,mean_seconds,accepted,accepted_accuracy_pct
+FA,typesafe/jev-1.14,184,0.687,154,99.4
+EN,typesafe/jev-1.14,172,0.443,132,94.7
+FA,gemini-decision-1,191,0.487,175,98.9
+EN,gemini-decision-1,173,0.467,138,96.4
+FA,pplx-decider-flash-v1.3,188,0.331,147,98.6
+EN,pplx-decider-flash-v1.3,166,0.330,133,94.7
+FA,pplx-decider-v1.3,192,0.437,156,99.4
+EN,pplx-decider-v1.3,169,0.460,137,94.9
+FA,subq-snap-1.2,190,0.360,171,98.8
+EN,subq-snap-1.2,174,0.353,149,94.0

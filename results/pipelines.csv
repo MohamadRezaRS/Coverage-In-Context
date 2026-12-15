@@ -1,0 +1,17 @@
+corpus,pipeline,answer_model,questions,ppr_pct,cer_pct,correct,accuracy_pct
+FA,P1,deepseek-v4-flash,200,88.5,53.0,121,60.5
+FA,P1,gpt-6.1-sol,200,88.5,53.0,141,70.5
+EN,P1,deepseek-v4-flash,200,75.0,32.5,124,62.0
+EN,P1,glm-5.3-flash,200,75.0,32.5,127,63.5
+FA,P2,deepseek-v4-flash,200,86.0,81.5,157,78.5
+FA,P2,gpt-6.1-sol,200,86.0,81.5,175,87.5
+EN,P2,deepseek-v4-flash,200,68.5,60.5,160,80.0
+EN,P2,glm-5.3-flash,200,68.5,60.5,166,83.0
+FA,P3,deepseek-v4-flash,200,92.5,88.0,160,80.0
+FA,P3,gpt-6.1-sol,200,92.5,88.0,186,93.0
+EN,P3,deepseek-v4-flash,200,72.0,65.0,166,83.0
+EN,P3,glm-5.3-flash,200,72.0,65.0,167,83.5
+FA,P4,deepseek-v4-flash,200,95.0,90.0,168,84.0
+FA,P4,gpt-6.1-sol,200,95.0,90.0,186,93.0
+EN,P4,deepseek-v4-flash,200,76.5,68.5,176,88.0
+EN,P4,glm-5.3-flash,200,76.5,68.5,179,89.5

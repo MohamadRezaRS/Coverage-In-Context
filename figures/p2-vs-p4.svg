@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="476" viewBox="0 0 1000 476" role="img"><title>P2 versus P4  /  Accuracy, cost and estimated time</title><desc>Each pair compares two complete systems on the same 200 questions. Changes are relative to P2.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="476" rx="16" fill="#f3f6f9"/>
+<text x="28" y="41" text-anchor="start" font-size="27" fill="#142d44" font-weight="700">P2 versus P4  /  Accuracy, cost and estimated time</text>
+<text x="28" y="72" text-anchor="start" font-size="18" fill="#466077" font-weight="400">Each pair compares two complete systems on the same 200 questions. Changes are relative to P2.</text>
+<text x="222" y="119" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">Answer accuracy</text>
+<text x="483" y="119" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">USD per 1,000 questions</text>
+<text x="746" y="119" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">Seconds per question</text>
+<text x="26" y="160" text-anchor="start" font-size="21" fill="#00786b" font-weight="700">Persian</text>
+<text x="222" y="160" text-anchor="start" font-size="19" fill="#00786b" font-weight="700">−3.5 pp</text>
+<text x="26" y="194" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">P2  Sol</text>
+<rect x="222" y="176" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="222" y="176" width="133.875" height="22" rx="4" fill="#75899e"/>
+<text x="383" y="194" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">87.5%</text>
+<text x="26" y="233" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P4  DeepSeek</text>
+<rect x="222" y="215" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="222" y="215" width="128.52" height="22" rx="4" fill="#00786b"/>
+<text x="383" y="233" text-anchor="start" font-size="17" fill="#142d44" font-weight="700">84.0%</text>
+<text x="483" y="160" text-anchor="start" font-size="19" fill="#00786b" font-weight="700">−88.1%</text>
+<rect x="483" y="176" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="483" y="176" width="136.7259" height="22" rx="4" fill="#75899e"/>
+<text x="644" y="194" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">$26.809</text>
+<rect x="483" y="215" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="483" y="215" width="16.2792" height="22" rx="4" fill="#00786b"/>
+<text x="644" y="233" text-anchor="start" font-size="17" fill="#142d44" font-weight="700">$3.192</text>
+<text x="746" y="160" text-anchor="start" font-size="19" fill="#00786b" font-weight="700">−40.3%</text>
+<rect x="746" y="176" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="746" y="176" width="138.65200000000002" height="22" rx="4" fill="#75899e"/>
+<text x="907" y="194" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">8.156</text>
+<rect x="746" y="215" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="746" y="215" width="82.75600000000001" height="22" rx="4" fill="#00786b"/>
+<text x="907" y="233" text-anchor="start" font-size="17" fill="#142d44" font-weight="700">4.868</text>
+<text x="26" y="317" text-anchor="start" font-size="21" fill="#3157a4" font-weight="700">English</text>
+<text x="222" y="317" text-anchor="start" font-size="19" fill="#3157a4" font-weight="700">+5.0 pp</text>
+<text x="26" y="351" text-anchor="start" font-size="18" fill="#142d44" font-weight="400">P2  GLM</text>
+<rect x="222" y="333" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="222" y="333" width="126.99" height="22" rx="4" fill="#75899e"/>
+<text x="383" y="351" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">83.0%</text>
+<text x="26" y="390" text-anchor="start" font-size="18" fill="#142d44" font-weight="700">P4  DeepSeek</text>
+<rect x="222" y="372" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="222" y="372" width="134.64" height="22" rx="4" fill="#3157a4"/>
+<text x="383" y="390" text-anchor="start" font-size="17" fill="#142d44" font-weight="700">88.0%</text>
+<text x="483" y="317" text-anchor="start" font-size="19" fill="#3157a4" font-weight="700">+9.2%</text>
+<rect x="483" y="333" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="483" y="333" width="19.308600000000002" height="22" rx="4" fill="#75899e"/>
+<text x="644" y="351" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">$3.786</text>
+<rect x="483" y="372" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="483" y="372" width="21.078300000000002" height="22" rx="4" fill="#3157a4"/>
+<text x="644" y="390" text-anchor="start" font-size="17" fill="#142d44" font-weight="700">$4.133</text>
+<text x="746" y="317" text-anchor="start" font-size="19" fill="#3157a4" font-weight="700">−7.7%</text>
+<rect x="746" y="333" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="746" y="333" width="81.345" height="22" rx="4" fill="#75899e"/>
+<text x="907" y="351" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">4.785</text>
+<rect x="746" y="372" width="153" height="22" rx="4" fill="#dfe7ef"/>
+<rect x="746" y="372" width="75.089" height="22" rx="4" fill="#3157a4"/>
+<text x="907" y="390" text-anchor="start" font-size="17" fill="#142d44" font-weight="700">4.417</text>
+<line x1="25" x2="972" y1="267" y2="267" stroke="#d7e1eb" stroke-width="2"/>
+<text x="26" y="453" text-anchor="start" font-size="17" fill="#466077" font-weight="400">Accuracy changes use percentage points (pp). Cost and time include routing and selection when used.</text></g></svg>

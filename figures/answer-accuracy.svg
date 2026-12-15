@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="425" viewBox="0 0 1000 425" role="img"><title>Answer accuracy by authorship and format</title><desc>Each cell covers 50 questions. Darker cells indicate more full-credit answers within each corpus.</desc><g font-family="Arial, sans-serif">
+<rect x="0" y="0" width="1000" height="425" rx="16" fill="#f3f6f9"/>
+<text x="28" y="41" text-anchor="start" font-size="27" fill="#142d44" font-weight="700">Answer accuracy by authorship and format</text>
+<text x="28" y="72" text-anchor="start" font-size="18" fill="#466077" font-weight="400">Each cell covers 50 questions. Darker cells indicate more full-credit answers within each corpus.</text>
+<text x="238" y="119" text-anchor="start" font-size="21" fill="#00786b" font-weight="700">Persian  /  GPT-6.1 Sol</text>
+<text x="280" y="155" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">P1</text>
+<text x="23" y="199" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">AI-written · choice</text>
+<rect x="238" y="169" width="84" height="48" rx="7" fill="#0a7d71"/>
+<text x="280" y="200" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">94%</text>
+<text x="23" y="252" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">Human-written · choice</text>
+<rect x="238" y="222" width="84" height="48" rx="7" fill="#1c877b"/>
+<text x="280" y="253" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">80%</text>
+<text x="23" y="305" text-anchor="start" font-size="17" fill="#142d44" font-weight="400">AI-written · open</text>
+<rect x="238" y="275" width="84" height="48" rx="7" fill="#85beb8"/>
+<text x="280" y="306" text-anchor="middle" font-size="20" fill="#142d44" font-weight="700">68%</text>
+<text x="23" y="358" text-anchor="start" font-size="17" fill="#142d44" font-weight="700">Human-written · open</text>
+<rect x="238" y="328" width="84" height="48" rx="7" fill="#d4e8e6"/>
+<text x="280" y="359" text-anchor="middle" font-size="20" fill="#142d44" font-weight="700">40%</text>
+<text x="369" y="155" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">P2</text>
+<rect x="327" y="169" width="84" height="48" rx="7" fill="#087c6f"/>
+<text x="369" y="200" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">96%</text>
+<rect x="327" y="222" width="84" height="48" rx="7" fill="#148377"/>
+<text x="369" y="253" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">86%</text>
+<rect x="327" y="275" width="84" height="48" rx="7" fill="#0f8074"/>
+<text x="369" y="306" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">90%</text>
+<rect x="327" y="328" width="84" height="48" rx="7" fill="#1f887d"/>
+<text x="369" y="359" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">78%</text>
+<text x="458" y="155" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">P3</text>
+<rect x="416" y="169" width="84" height="48" rx="7" fill="#057b6e"/>
+<text x="458" y="200" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">98%</text>
+<rect x="416" y="222" width="84" height="48" rx="7" fill="#0a7d71"/>
+<text x="458" y="253" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">94%</text>
+<rect x="416" y="275" width="84" height="48" rx="7" fill="#0a7d71"/>
+<text x="458" y="306" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">94%</text>
+<rect x="416" y="328" width="84" height="48" rx="7" fill="#148377"/>
+<text x="458" y="359" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">86%</text>
+<text x="547" y="155" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">P4</text>
+<rect x="505" y="169" width="84" height="48" rx="7" fill="#057b6e"/>
+<text x="547" y="200" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">98%</text>
+<rect x="505" y="222" width="84" height="48" rx="7" fill="#0a7d71"/>
+<text x="547" y="253" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">94%</text>
+<rect x="505" y="275" width="84" height="48" rx="7" fill="#087c6f"/>
+<text x="547" y="306" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">96%</text>
+<rect x="505" y="328" width="84" height="48" rx="7" fill="#178478"/>
+<text x="547" y="359" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">84%</text>
+<text x="620" y="119" text-anchor="start" font-size="21" fill="#3157a4" font-weight="700">English  /  GLM-5.3 Flash</text>
+<text x="662" y="155" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">P1</text>
+<rect x="620" y="169" width="84" height="48" rx="7" fill="#3b5fa9"/>
+<text x="662" y="200" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">92%</text>
+<rect x="620" y="222" width="84" height="48" rx="7" fill="#c1cde4"/>
+<text x="662" y="253" text-anchor="middle" font-size="20" fill="#142d44" font-weight="700">52%</text>
+<rect x="620" y="275" width="84" height="48" rx="7" fill="#4869ae"/>
+<text x="662" y="306" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">80%</text>
+<rect x="620" y="328" width="84" height="48" rx="7" fill="#f4f6fa"/>
+<text x="662" y="359" text-anchor="middle" font-size="20" fill="#142d44" font-weight="700">30%</text>
+<text x="751" y="155" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">P2</text>
+<rect x="709" y="169" width="84" height="48" rx="7" fill="#375ca7"/>
+<text x="751" y="200" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">96%</text>
+<rect x="709" y="222" width="84" height="48" rx="7" fill="#98abd2"/>
+<text x="751" y="253" text-anchor="middle" font-size="20" fill="#142d44" font-weight="700">70%</text>
+<rect x="709" y="275" width="84" height="48" rx="7" fill="#4466ac"/>
+<text x="751" y="306" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">84%</text>
+<rect x="709" y="328" width="84" height="48" rx="7" fill="#4668ad"/>
+<text x="751" y="359" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">82%</text>
+<text x="840" y="155" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">P3</text>
+<rect x="798" y="169" width="84" height="48" rx="7" fill="#3b5fa9"/>
+<text x="840" y="200" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">92%</text>
+<rect x="798" y="222" width="84" height="48" rx="7" fill="#8aa0cb"/>
+<text x="840" y="253" text-anchor="middle" font-size="20" fill="#142d44" font-weight="700">76%</text>
+<rect x="798" y="275" width="84" height="48" rx="7" fill="#4164ab"/>
+<text x="840" y="306" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">86%</text>
+<rect x="798" y="328" width="84" height="48" rx="7" fill="#4869ae"/>
+<text x="840" y="359" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">80%</text>
+<text x="929" y="155" text-anchor="middle" font-size="18" fill="#466077" font-weight="700">P4</text>
+<rect x="887" y="169" width="84" height="48" rx="7" fill="#395ea8"/>
+<text x="929" y="200" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">94%</text>
+<rect x="887" y="222" width="84" height="48" rx="7" fill="#3d61a9"/>
+<text x="929" y="253" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">90%</text>
+<rect x="887" y="275" width="84" height="48" rx="7" fill="#3f63aa"/>
+<text x="929" y="306" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">88%</text>
+<rect x="887" y="328" width="84" height="48" rx="7" fill="#4164ab"/>
+<text x="929" y="359" text-anchor="middle" font-size="20" fill="#ffffff" font-weight="700">86%</text>
+<text x="24" y="404" text-anchor="start" font-size="17" fill="#466077" font-weight="400">Human-written open answers gained 38 percentage points in Persian and 52 in English from P1 to P2.</text></g></svg>

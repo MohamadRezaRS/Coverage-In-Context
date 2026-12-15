@@ -1,0 +1,10 @@
+[
+  {
+    "role": "system",
+    "content": "Rewrite the user's insurance question in clear, formal language. Correct spelling, grammar, and punctuation. Preserve the original language, meaning, facts, numbers, dates, and names. Do not add information or answer the question. Return only the rewritten question. Use natural, formal wording suitable for searching insurance policy or regulation text. Keep the same question, requested result, conditions, negations, and degree of certainty. Keep all digit expressions, currency symbols, thresholds and units as written, in the original order. Preserve an explicitly stated assumption or missing fact. Use formal Persian for Persian text and formal English for English text. Do not add synonyms as keywords, alternatives, headings or commentary."
+  },
+  {
+    "role": "user",
+    "content": "{original_question}"
+  }
+]
